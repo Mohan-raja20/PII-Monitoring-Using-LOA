@@ -1,0 +1,10 @@
+# 🔐 PII Monitoring using LOA
+
+This project detects suspicious activity in cloud systems using LOA.
+
+## Features
+- Detect abnormal behavior
+- Simple LOA-based logic
+
+## Run
+python main.py
